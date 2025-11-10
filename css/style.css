@@ -1,0 +1,148 @@
+@import url("https://fonts.googleapis.com/css2?family=Arvo:ital,wght@0,400;0,700;1,400;1,700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Titillium+Web:ital,wght@0,200;0,300;0,400;0,600;0,700;0,900;1,200;1,300;1,400;1,600;1,700&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap");
+body {
+  margin: 0;
+  padding: 0;
+}
+.intro1 {
+  color: #ffffff;
+  background-color: black;
+  font-size: small;
+  padding: 8px 256px;
+}
+
+.intro1 a {
+  text-decoration: none;
+  color: inherit;
+  margin-right: 12px;
+}
+
+.intro2 h1 {
+  margin: 0;
+  padding: 0.5rem 0;
+  text-align: center;
+  font-family: "Montserrat", sans-serif;
+  font-size: 80px;
+}
+#iffi {
+  text-align: center;
+  margin: 10px;
+}
+#iffi span {
+  color: rgba(128, 128, 128, 1);
+}
+.tt {
+  border: none;
+  height: 3px;
+  background-color: black;
+}
+.intro5 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between; /* left side links, right side search */
+
+  padding: 10px 20px;
+}
+
+.intro5 a {
+  color: rgb(20, 19, 19);
+  text-decoration: none;
+  margin: 0 8px;
+  font-size: 14px;
+}
+
+.intro5 a:hover {
+  text-decoration: underline;
+}
+
+/* Search box styling */
+.search-box {
+  display: flex;
+  align-items: center;
+}
+
+.search-box input {
+  padding: 4px 6px;
+  border: none;
+  border-radius: 3px 0 0 3px;
+  font-size: 12px;
+  outline: none;
+}
+
+.search-box button {
+  padding: 4px 6px;
+  border: none;
+  background-color: white;
+  color: black;
+  border-radius: 0 3px 3px 0;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.search-box button:hover {
+  background-color: #181616;
+}
+
+img {
+  width: 100%;
+}
+h2 {
+  text-transform: uppercase;
+}
+p {
+  color: #181616;
+}
+
+.blue {
+  background-color: aliceblue;
+}
+
+h1 {
+  font-size: 120px;
+  text-align: justify;
+}
+ul {
+  margin-top: -90px;
+}
+
+ul li {
+  font-size: 40px;
+}
+.ff {
+  font-size: 20px;
+  text-decoration: underline;
+  margin-bottom: 20px;
+}
+.sha {
+  display: flex;
+  font-size: 25px;
+  max-width: 1280px;
+}
+
+.sha .col {
+  flex: 1;
+  text-align: justify;
+}
+.photo {
+  width: 100%;
+  aspect-ratio: 1/1;
+}
+.sha .col {
+  margin-right: 30px;
+  text-align: justify;
+}
+.sha .you.we {
+  padding: 8px 0;
+  border-top: 2px solid black;
+  border-bottom: 3px solid black;
+}
+.ask {
+  font-size: 25px;
+  margin-top: 40px;
+}
+.owner {
+  max-width: 356px;
+}
+.dyd {
+  text-align: justify;
+  font-size: 25px;
+}
